@@ -1,23 +1,23 @@
 Command Line Tools
-[ ] Instructions
-[ ] Common Problems
-[ ] Detailed Infos
-[ ] Success
+[✅] Instructions
+[✅] Common Problems
+[✅] Detailed Infos
+[✅] Success
 
 Homebrew
-[ ] Instructions
+[✅] Instructions
 [ ] Common Problems
 [ ] Detailed Infos
 [ ] Success
 
 Github Account
-[ ] Instructions
+[✅] Instructions
 [ ] Common Problems
 [ ] Detailed Infos
 [ ] Success
 
 Sublime
-[ ] Instructions
+[✅] Instructions
 [ ] Common Problems
 [ ] Detailed Infos
 [ ] Success
